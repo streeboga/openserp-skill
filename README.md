@@ -1,5 +1,7 @@
 # OpenSERP Skill for OpenClaw
 
+> An open source project by [EQ Platform](https://eq.team) — [project page](https://eq.team/open-source/oss-openserp-skill/)
+
 Agent skill for using [OpenSERP](https://github.com/karust/openserp) — self-hosted SERP API.
 
 Provides real-time search results from Google, Yandex, Bing, Baidu, and DuckDuckGo.
